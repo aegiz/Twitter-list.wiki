@@ -1,9 +1,9 @@
-** Lien ver la doc : **
+# Lien ver la doc :
 
 https://docs.google.com/document/d/1TBk5tUSIVYM1dcukVYTBt83LoD2CW_kOJKBGHwTjXTA/edit?usp=sharing
 
 
-** TODO & incoming features
+## TODO & incoming features
 
 -  Faire un petit calcul pour savoir combien d'utilisateurs afficher par page
 -  Cleaner les données inutiles récupérer par Twitter sur les différentes variables
