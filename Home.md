@@ -6,8 +6,6 @@ https://docs.google.com/document/d/1TBk5tUSIVYM1dcukVYTBt83LoD2CW_kOJKBGHwTjXTA/
 ## TODO & incoming features
 
 -  Faire un petit calcul pour savoir combien d'utilisateurs afficher par page
--  Cleaner les données inutiles récupérer par Twitter sur les différentes variables
--  Commenter le nom de chaque variable
 -  Désactiver les filters s'il y a des cell to update
 -  Gérer le cas où la personne a plus de 2800 followings
 -  Au scroll faire aussi descendre l'axe des abscisses pour pouvoir continuer à suivre les listes
