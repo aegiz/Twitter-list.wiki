@@ -8,7 +8,7 @@ https://docs.google.com/document/d/1TBk5tUSIVYM1dcukVYTBt83LoD2CW_kOJKBGHwTjXTA/
 -  Faire un petit calcul pour savoir combien d'utilisateurs afficher par page
 -  Désactiver les filters s'il y a des cell to update
 -  Gérer le cas où la personne a plus de 2800 followings
--  Au scroll faire aussi descendre l'axe des abscisses pour pouvoir continuer à suivre les listes
+-  Reduire le nombre de watcher et utiliser cette méthode s'il y en a vraiment beaucoup : https://github.com/shahata/angular-viewport-watch
 -  Au clic sur une rangée : afficher (dans une popup?) plus d'informations sur l'utilisateur.
 -  Pouvoir nottamment unfollow un utilisateur et le supprimer par la même occasion des listes dans lesquelles il était.
 -  Prévoir le fait que l'utilisateur ait 40 listes
