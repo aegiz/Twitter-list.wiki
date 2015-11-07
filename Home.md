@@ -5,6 +5,7 @@ https://docs.google.com/document/d/1TBk5tUSIVYM1dcukVYTBt83LoD2CW_kOJKBGHwTjXTA/
 
 ## TODO & incoming features
 
+-  Une jolie interface pour notre application
 -  Faire un petit calcul pour savoir combien d'utilisateurs afficher par page
 -  Désactiver les filters s'il y a des cell to update
 -  Gérer le cas où la personne a plus de 2800 followings
