@@ -5,12 +5,12 @@ https://docs.google.com/document/d/1TBk5tUSIVYM1dcukVYTBt83LoD2CW_kOJKBGHwTjXTA/
 
 ## TODO & incoming features
 
--  Une jolie interface pour notre application
+-  [WIP] Une jolie interface pour notre application
+-  Mettre en local un json pour pouvoir travailler sans la twitter connection 
 -  Désactiver les filters s'il y a des cell to update
 -  Gérer le cas où la personne a plus de 2800 followings
 -  Au clic sur une rangée : afficher (dans une popup?) plus d'informations sur l'utilisateur.
 -  Pouvoir nottamment unfollow un utilisateur et le supprimer par la même occasion des listes dans lesquelles il était.
--  [WIP] Prévoir le fait que l'utilisateur ait + de 10 listes
 - Ajouter une liste?
 -  Mobile ?
 -  Popup de confirmation si l'utilisateur quitte et il a des changements non enregistrés
