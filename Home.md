@@ -6,7 +6,6 @@ https://docs.google.com/document/d/1TBk5tUSIVYM1dcukVYTBt83LoD2CW_kOJKBGHwTjXTA/
 ## TODO & incoming features
 
 -  [WIP] Une jolie interface pour notre application
--  Mettre en local un json pour pouvoir travailler sans la twitter connection 
 -  Désactiver les filters s'il y a des cell to update
 -  Gérer le cas où la personne a plus de 2800 followings
 -  Au clic sur une rangée : afficher (dans une popup?) plus d'informations sur l'utilisateur.
