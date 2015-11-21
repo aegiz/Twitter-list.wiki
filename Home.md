@@ -4,8 +4,8 @@ https://docs.google.com/document/d/1TBk5tUSIVYM1dcukVYTBt83LoD2CW_kOJKBGHwTjXTA/
 
 
 ## TODO & incoming features
-
--  bug 404 sur certaines images de profil user
+-  [WIP] Bug sur la recherche quand on a activé un filtre idem après avoir selectionné un user et l'avoir ajouté à une liste
+-  Mettre du style sur le tableau quand il n'y a pas de liste
 -  [WIP] Une jolie interface pour notre application
 -  Désactiver les filters s'il y a des cell to update
 -  Gérer le cas où la personne a plus de 2800 followings
