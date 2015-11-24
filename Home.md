@@ -4,7 +4,6 @@ https://docs.google.com/document/d/1TBk5tUSIVYM1dcukVYTBt83LoD2CW_kOJKBGHwTjXTA/
 
 
 ## TODO & incoming features
--  [WIP] L’animation de subscribe
 -  Bug: quand l'on a plusieurs pages et que l'on souscrit un mec on veut rester sur cette page
 -  Mettre du style sur le tableau quand il n'y a pas de liste
 -  [WIP] Une jolie interface pour notre application
