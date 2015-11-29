@@ -9,7 +9,7 @@ https://docs.google.com/document/d/1TBk5tUSIVYM1dcukVYTBt83LoD2CW_kOJKBGHwTjXTA/
 -  Une jolie interface pour notre loader
 -  Au clic sur ... une rangée? : afficher (dans une popup?) plus d'informations sur l'utilisateur... Et pour cela utiliser la méthode : getTwitterInfos.get('/users/lookup?user_id=' + item.id)
 -  Pouvoir nottamment unfollow un utilisateur et le supprimer par la même occasion des listes dans lesquelles il était.
--  Ajouter une liste?
+-  [WIP] Ajouter une liste?
 -  Mobile ?
 -  Deconnexion de son espace
 
